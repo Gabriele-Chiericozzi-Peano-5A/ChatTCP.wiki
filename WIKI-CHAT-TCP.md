@@ -11,9 +11,12 @@ Lo scambio di messaggi è possibile grazie alla classe _PrintWrite_ e alla class
 ## 
 La classe Listener, collegata alla principale, si occupa della gestione dei flussi dei caratteri dei messaggi provenienti dal Server, tramite un metodo run().
 ## 
-Se l'utente vuole uscire dalla chat, basta che inviare come messaggio "exit" ed esso uscirà dalla connessione con il Server.
+Se l'utente vuole uscire dalla chat, basta che invia come messaggio "exit" ed esso uscirà dalla connessione con il Server.
 ##
-Il ServerTCP, invece, si occupa di richiedere il numero di porta all'utente sulla quale si vuole che il server rimanga in ascolto. La comunicazione viene stabilita attraverso la creazione di un socket attraverso la classe "ServerSocket".
+Il ServerTCP, invece, si occupa di richiedere il numero di porta all'utente sulla quale vuole che il server rimanga in ascolto. 
+La comunicazione viene stabilita attraverso la creazione di un socket attraverso la classe "ServerSocket".
+##
+Attraverso il SocketWorker viene gestito ogni singolo client della chat
 
 
 
