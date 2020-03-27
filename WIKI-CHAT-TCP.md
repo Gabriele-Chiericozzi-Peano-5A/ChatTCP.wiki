@@ -16,7 +16,7 @@ Se l'utente vuole uscire dalla chat, basta che invia come messaggio "exit" ed es
 Il ServerTCP, invece, si occupa di richiedere il numero di porta all'utente sulla quale vuole che il server rimanga in ascolto. 
 La comunicazione viene stabilita attraverso la creazione di un socket attraverso la classe "ServerSocket".
 ##
-Attraverso il SocketWorker viene gestito ogni singolo client della chat
+Attraverso il SocketWorker viene gestito ogni singolo client della chat.
 
 
 
