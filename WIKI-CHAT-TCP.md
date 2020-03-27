@@ -9,7 +9,7 @@ Nel progetto è presente un Thread che è sempre in ascolto per i messaggi prove
 
 Lo scambio di messaggi è possibile grazie alla classe _PrintWrite_ e alla classe _BufferedReader_, che si occupano del flusso dei caratteri.
 ## 
-La classe Listener, collegata alla principale, si occupa della gestione dei flussi dei caratteri dei messaggi provenienti dal Server, tramite un metodo run().
+La classe Listener si occupa della gestione dei flussi dei caratteri dei messaggi provenienti dal Server, tramite un metodo run().
 ## 
 Se l'utente vuole uscire dalla chat, basta che invia come messaggio "exit" ed esso uscirà dalla connessione con il Server.
 ##
