@@ -1,5 +1,5 @@
 ## CHAT TCP
-Dopo aver svolto in classe la chatUDP, abbiamo provato a sviluppare una chatTCP, quindi uno scambio di messaggi da parte di più client, scritto tutto in java, su NetBeans.
+In classe abbiamo provato a sviluppare una chatTCP, cioè uno scambio di messaggi da parte di più client, scritto tutto in java, su NetBeans.
 ## 
 La connessione tra i Clients con il Server avviene tramite la creazione del Socket.
 ## 
